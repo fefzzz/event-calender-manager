@@ -1,7 +1,12 @@
 {
-  "ran_at": "2026-11-29T13:55:44.659715Z",
-  "new": 2,
-  "skipped": 17,
+  "ran_at": "2026-11-30T16:29:59.101607Z",
+  "new": 1,
+  "skipped": 8,
   "total_in_horizon": 8,
-  "errors": []
+  "errors": [
+    {
+      "source": "eventbrite-stuttgart",
+      "message": "405 Client Error: Not Allowed for url: https://www.eventbrite.de/d/germany--stuttgart/events/"
+    }
+  ]
 }
