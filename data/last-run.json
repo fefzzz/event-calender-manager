@@ -1,8 +1,8 @@
 {
-  "ran_at": "2026-12-01T23:24:11.952972Z",
+  "ran_at": "2026-12-03T04:32:26.074445Z",
   "new": 2,
-  "skipped": 7,
-  "total_in_horizon": 8,
+  "skipped": 6,
+  "total_in_horizon": 7,
   "errors": [
     {
       "source": "eventbrite-stuttgart",
