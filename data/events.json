@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T14:08:05.951299Z",
-  "count": 7,
+  "updated_at": "2026-12-07T16:36:10.740692Z",
+  "count": 10,
   "events": [
     {
       "id": "stuttgart-official:936694c0cb248d4a",
@@ -13,7 +13,33 @@
       "city": "Stuttgart",
       "region": "Baden-Württemberg",
       "description": "Die GEDOK, das größte Künstlerinnen-Netzwerk im deutschsprachigen Raum, feiert sein 100-jähriges Bestehen. Die GEDOK Stuttgart begeht das Jubiläum mit einer ...",
-      "discovered_at": "2026-12-06T14:08:05.619979Z"
+      "discovered_at": "2026-12-07T16:36:00.434824Z"
+    },
+    {
+      "id": "eventbrite-stuttgart:b74be0fbf0545ff4",
+      "source": "eventbrite-stuttgart",
+      "title": "HBR Book Webinar:  The Scientific Mindset",
+      "start": "2026-12-08T00:00:00+01:00",
+      "end": "2026-12-08T00:00:00+01:00",
+      "location": "Stuttgart",
+      "url": "https://www.eventbrite.co.uk/e/hbr-book-webinar-the-scientific-mindset-tickets-2003708909286",
+      "city": "Stuttgart",
+      "region": "Baden-Württemberg",
+      "description": "Thinking scientifically to drive better business decisions with Stefan Thomke",
+      "discovered_at": "2026-12-07T16:36:00.491188Z"
+    },
+    {
+      "id": "eventbrite-stuttgart:f4c528f5c6932e3d",
+      "source": "eventbrite-stuttgart",
+      "title": "HBR Press Webinar:  The Scientific Mindset",
+      "start": "2026-12-08T00:00:00+01:00",
+      "end": "2026-12-08T00:00:00+01:00",
+      "location": "Stuttgart",
+      "url": "https://www.eventbrite.com/e/hbr-press-webinar-the-scientific-mindset-tickets-2003821631441",
+      "city": "Stuttgart",
+      "region": "Baden-Württemberg",
+      "description": "Thinking scientifically to drive better business decisions with Stefan Thomke",
+      "discovered_at": "2026-12-07T16:36:00.491188Z"
     },
     {
       "id": "stuttgart-official:8e3f0505dc4b9340",
@@ -26,7 +52,7 @@
       "city": "Stuttgart",
       "region": "Baden-Württemberg",
       "description": "Künstliche Intelligenz verändert unser Menschenbild und wirft neue ethische Fragen auf: Wer trägt Verantwortung für autonome Entscheidungen?",
-      "discovered_at": "2026-12-06T14:08:05.619979Z"
+      "discovered_at": "2026-12-07T16:36:00.434824Z"
     },
     {
       "id": "stuttgart-official:a44d60cb6709c704",
@@ -39,7 +65,7 @@
       "city": "Stuttgart",
       "region": "Baden-Württemberg",
       "description": "Vortrag von Thomas Kaltenbach in Zusammenarbeit mit dem Chaos Computer Club Stuttgart",
-      "discovered_at": "2026-12-06T14:08:05.619979Z"
+      "discovered_at": "2026-12-07T16:36:00.434824Z"
     },
     {
       "id": "stuttgart-official:83dcfd7272c49167",
@@ -52,7 +78,20 @@
       "city": "Stuttgart",
       "region": "Baden-Württemberg",
       "description": "Das Bildungszentrum des Landesdatenschutzbeauftragten bietet eine Einführung in das Datenschutzrecht an.",
-      "discovered_at": "2026-12-06T14:08:05.619979Z"
+      "discovered_at": "2026-12-07T16:36:00.434824Z"
+    },
+    {
+      "id": "eventbrite-stuttgart:e584ced1a8fb6e55",
+      "source": "eventbrite-stuttgart",
+      "title": "10 Jahre Cyber Valley: KI! Robotik! Und wir?",
+      "start": "2026-12-15T00:00:00+01:00",
+      "end": "2026-12-15T00:00:00+01:00",
+      "location": "Schillerplatz 6, Stuttgart",
+      "url": "https://www.eventbrite.de/e/10-jahre-cyber-valley-ki-robotik-und-wir-tickets-2003964960141",
+      "city": "Stuttgart",
+      "region": "Baden-Württemberg",
+      "description": null,
+      "discovered_at": "2026-12-07T16:36:00.491188Z"
     },
     {
       "id": "stuttgart-official:2b7965a5c2a331b4",
@@ -65,7 +104,7 @@
       "city": "Stuttgart",
       "region": "Baden-Württemberg",
       "description": "Wie verändern KI und Robotik unseren Alltag und unser Zusammenleben? Wer gestaltet ihren Einsatz und welche Möglichkeiten haben wir als Gesellschaft, darauf Einfluss ...",
-      "discovered_at": "2026-12-06T14:08:05.619979Z"
+      "discovered_at": "2026-12-07T16:36:00.434824Z"
     },
     {
       "id": "stuttgart-official:abfb37a87ed59d07",
@@ -78,7 +117,7 @@
       "city": "Stuttgart",
       "region": "Baden-Württemberg",
       "description": "Künstliche Intelligenz (KI) ist allgegenwärtig und begegnet uns vielfach im Alltag. In der hybriden Reihe „KI entdecken – alltagsnah und praktisch“ geht es um ...",
-      "discovered_at": "2026-12-06T14:08:05.619979Z"
+      "discovered_at": "2026-12-07T16:36:00.434824Z"
     },
     {
       "id": "stuttgart-official:cb5105a6fe0a140e",
@@ -91,7 +130,7 @@
       "city": "Stuttgart",
       "region": "Baden-Württemberg",
       "description": "Am 28. Juni 2025 trat das Barrierefreiheitsstärkungsgesetz in Kraft und viele Websites müssen barrierefrei sein, sonst drohen Abmahnungen.",
-      "discovered_at": "2026-12-06T14:08:05.619979Z"
+      "discovered_at": "2026-12-07T16:36:00.434824Z"
     }
   ]
 }
