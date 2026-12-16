@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T00:53:09.476755Z",
+  "updated_at": "2026-12-16T15:45:01.572992Z",
   "count": 3,
   "events": [
     {
@@ -13,7 +13,7 @@
       "city": "Stuttgart",
       "region": "Baden-Württemberg",
       "description": "Die GEDOK, das größte Künstlerinnen-Netzwerk im deutschsprachigen Raum, feiert sein 100-jähriges Bestehen. Die GEDOK Stuttgart begeht das Jubiläum mit einer ...",
-      "discovered_at": "2026-12-16T00:53:09.257211Z"
+      "discovered_at": "2026-12-16T15:45:01.017894Z"
     },
     {
       "id": "stuttgart-official:abfb37a87ed59d07",
@@ -26,7 +26,7 @@
       "city": "Stuttgart",
       "region": "Baden-Württemberg",
       "description": "Künstliche Intelligenz (KI) ist allgegenwärtig und begegnet uns vielfach im Alltag. In der hybriden Reihe „KI entdecken – alltagsnah und praktisch“ geht es um ...",
-      "discovered_at": "2026-12-16T00:53:09.257211Z"
+      "discovered_at": "2026-12-16T15:45:01.017894Z"
     },
     {
       "id": "stuttgart-official:cb5105a6fe0a140e",
@@ -39,7 +39,7 @@
       "city": "Stuttgart",
       "region": "Baden-Württemberg",
       "description": "Am 28. Juni 2025 trat das Barrierefreiheitsstärkungsgesetz in Kraft und viele Websites müssen barrierefrei sein, sonst drohen Abmahnungen.",
-      "discovered_at": "2026-12-16T00:53:09.257211Z"
+      "discovered_at": "2026-12-16T15:45:01.017894Z"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "ran_at": "2026-12-16T00:53:09.476755Z",
-  "new": 2,
-  "skipped": 3,
+  "ran_at": "2026-12-16T15:45:01.572992Z",
+  "new": 0,
+  "skipped": 5,
   "total_in_horizon": 3,
   "errors": [
     {
