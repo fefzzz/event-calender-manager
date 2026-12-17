@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-16T15:45:01.572992Z",
+  "updated_at": "2026-12-17T11:24:52.362753Z",
   "count": 3,
   "events": [
     {
-      "id": "stuttgart-official:b90326a45e9d7f79",
+      "id": "stuttgart-official:6e62c6ce3026ca44",
       "source": "stuttgart-official",
       "title": "Die Erinnerung erfinden wir uns selbst – 100 Jahre GEDOK",
-      "start": "2026-12-16T07:00:00+01:00",
+      "start": "2026-12-17T07:00:00+01:00",
       "end": null,
       "location": "Stuttgart",
       "url": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/die-erinnerung-erfinden-wir-uns-selbst-100-jahre-gedok-537247?p=sig%3Av61x8R1orwld9n7Z%2C1118%2C1561%2C%2Fservice%2Fveranstaltungen.php%2C494598",
       "city": "Stuttgart",
       "region": "Baden-Württemberg",
       "description": "Die GEDOK, das größte Künstlerinnen-Netzwerk im deutschsprachigen Raum, feiert sein 100-jähriges Bestehen. Die GEDOK Stuttgart begeht das Jubiläum mit einer ...",
-      "discovered_at": "2026-12-16T15:45:01.017894Z"
+      "discovered_at": "2026-12-17T11:24:52.142486Z"
     },
     {
       "id": "stuttgart-official:abfb37a87ed59d07",
@@ -26,7 +26,7 @@
       "city": "Stuttgart",
       "region": "Baden-Württemberg",
       "description": "Künstliche Intelligenz (KI) ist allgegenwärtig und begegnet uns vielfach im Alltag. In der hybriden Reihe „KI entdecken – alltagsnah und praktisch“ geht es um ...",
-      "discovered_at": "2026-12-16T15:45:01.017894Z"
+      "discovered_at": "2026-12-17T11:24:52.142486Z"
     },
     {
       "id": "stuttgart-official:cb5105a6fe0a140e",
@@ -39,7 +39,7 @@
       "city": "Stuttgart",
       "region": "Baden-Württemberg",
       "description": "Am 28. Juni 2025 trat das Barrierefreiheitsstärkungsgesetz in Kraft und viele Websites müssen barrierefrei sein, sonst drohen Abmahnungen.",
-      "discovered_at": "2026-12-16T15:45:01.017894Z"
+      "discovered_at": "2026-12-17T11:24:52.142486Z"
     }
   ]
 }
