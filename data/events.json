@@ -1,32 +1,19 @@
 {
-  "updated_at": "2026-12-18T10:54:59.139062Z",
-  "count": 2,
+  "updated_at": "2026-12-24T12:04:28.829026Z",
+  "count": 1,
   "events": [
     {
-      "id": "stuttgart-official:abfb37a87ed59d07",
+      "id": "stuttgart-official:cdde8cc58eb76bfd",
       "source": "stuttgart-official",
-      "title": "Lokale KI – Künstliche Intelligenz auf dem eigenen Gerät",
-      "start": "2026-12-18T09:00:00+01:00",
+      "title": "Diversity Day: Strategische Ansätze für Vielfalt und Chancengleichheit in Unternehmen",
+      "start": "2027-01-22T07:45:00+01:00",
       "end": null,
       "location": "Stuttgart",
-      "url": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/lokale-ki-kuenstliche-intelligenz-auf-dem-eigenen-geraet-532399?p=sig%3AuqvAEz0X770RQwZa%2C1118%2C1561%2C%2Fservice%2Fveranstaltungen.php%2C488173",
+      "url": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/diversity-day-strategische-ansaetze-fuer-vielfalt-und-chancengleichheit-in-unternehmen-539574?p=sig%3A89LNGj_2hSMJTIrL%2C1118%2C1561%2C%2Fservice%2Fveranstaltungen.php%2C498001",
       "city": "Stuttgart",
       "region": "Baden-Württemberg",
-      "description": "Künstliche Intelligenz (KI) ist allgegenwärtig und begegnet uns vielfach im Alltag. In der hybriden Reihe „KI entdecken – alltagsnah und praktisch“ geht es um ...",
-      "discovered_at": "2026-12-18T10:54:58.883370Z"
-    },
-    {
-      "id": "stuttgart-official:cb5105a6fe0a140e",
-      "source": "stuttgart-official",
-      "title": "Webinar: Digitale Barrierefreiheit Was Unternehmen jetzt wissen müssen!",
-      "start": "2026-12-18T10:00:00+01:00",
-      "end": null,
-      "location": "Stuttgart",
-      "url": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/webinar-digitale-barrierefreiheit-was-unternehmen-jetzt-wissen-muessen-505984?p=sig%3AgV9KJ3I6iAhhFmG0%2C1118%2C1561%2C%2Fservice%2Fveranstaltungen.php%2C432018",
-      "city": "Stuttgart",
-      "region": "Baden-Württemberg",
-      "description": "Am 28. Juni 2025 trat das Barrierefreiheitsstärkungsgesetz in Kraft und viele Websites müssen barrierefrei sein, sonst drohen Abmahnungen.",
-      "discovered_at": "2026-12-18T10:54:58.883370Z"
+      "description": "Vielfalt und Chancengleichheit sind entscheidend für nachhaltigen Unternehmenserfolg. Beim Diversity Day geht es darum, wie aus Haltung konkrete Wirkung wird.",
+      "discovered_at": "2026-12-24T12:04:28.490079Z"
     }
   ]
 }
